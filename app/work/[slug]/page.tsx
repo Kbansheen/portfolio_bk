@@ -20,7 +20,7 @@ export async function generateMetadata(props: Props) {
   return {
     title: p.title,
     description: p.summary,
-    alternates: { canonical: "/work/" + p.slug },
+    alternates: { canonical: "/work/" + p.slug + "/" },
     openGraph: {
       title: p.title,
       description: p.summary,

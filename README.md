@@ -34,14 +34,12 @@ Open [the production preview](http://127.0.0.1:4317). Only one preview can occup
 - Use only a reviewed, phone-free PDF at public/Bansheen-Kaur.pdf. Inspect text extraction, metadata and embedded links before publishing future versions. The email action opens a local email client. Copy buttons use the Clipboard API on HTTPS or localhost and provide a selectable fallback.
 - Change colour tokens and breakpoints in app/globals.css, shared navigation in components/Controls.tsx, and metadata in app/layout.tsx and content/site.ts. Update public/social.png when the brand changes. Run build and manual checks after edits.
 
-## Deployment preparation
+## Publish updates to GitHub Pages
 
-The Next.js source lives on main. The original site is preserved locally on backup/pre-redesign at 31617c6. The root index.html, favicon.svg, css/, js/ and images/ keep the original GitHub Pages site available until the new design is deployed. Its résumé link uses the phone-free PDF in public/. Next.js uses app/page.tsx.
+The public site is [Bansheen Kaur](https://kbansheen.github.io/portfolio_bk/). GitHub Pages serves the repository root from main. Edit the source in app/, components/, content/ and public/. The checked-in root HTML, static assets, _next/ and work/ are exported files. Keep .nojekyll so GitHub serves the Next.js bundles.
 
-1. Review the main branch before connecting a deployment service. A push to an integrated repository may trigger hosting automatically.
-2. Import the project root into Vercel using its Next.js preset, Node 24, npm ci and npm run build. Keep the default Next.js output setting. The application configuration is in next.config.ts. No static export or custom routing rules are needed.
-3. Set SITE_URL to the final HTTPS origin with no path before the production build. This configures canonical links, Open Graph images, robots and the sitemap. The fallback is VERCEL_PROJECT_PRODUCTION_URL, then the local preview origin. Check the resulting host before public release.
-4. Verify the hosted preview on mobile and desktop, including the PDF, email, social links, citations, static case-study routes, 404, sitemap and robots. Recheck Lighthouse over the deployed network. Promote only after approval.
-5. The existing GitHub Pages site is separate. Plan a redirect or retirement after the replacement is verified. The old public PDF and repository history may still expose contact information.
+1. Run npm run lint and npm run typecheck.
+2. Run npm run build:pages. This sets the public base path and domain and copies the export to the repository root. Review the diff. Remove obsolete exported routes when retiring a project.
+3. Commit the source and updated export together. Pushing main publishes the changes. Check the Pages deployment and test the site in a signed-out browser.
 
-See [QA.md](QA.md) for test results and unresolved evidence.
+The local backup/pre-redesign branch preserves the earlier static site. Commit 1daf412 is the last revision before the public redesign. The QA scores describe the Next.js server build before static export.

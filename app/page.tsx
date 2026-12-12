@@ -1,3 +1,4 @@
+import { basePath } from "@/content/portfolio";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -134,7 +135,7 @@ export default function Home() {
         <div>
           <div className="eyebrow">01 / About</div>
           <Image
-            src="/portrait.jpg"
+            src={basePath + "/portrait.jpg"}
             width={267}
             height={257}
             alt="Bansheen Kaur"
@@ -173,7 +174,7 @@ export default function Home() {
                 )}
                 {i === 1 ? (
                   <Image
-                    src="/chat-interface.png"
+                    src={basePath + "/chat-interface.png"}
                     width={1306}
                     height={586}
                     alt=""

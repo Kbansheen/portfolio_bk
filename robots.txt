@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://kbansheen.github.io/portfolio_bk/sitemap.xml

@@ -1,0 +1,6 @@
+:HL["/portfolio_bk/_next/static/chunks/1qbkn-nj7f3nm.css","style"]
+:HL["/portfolio_bk/_next/static/media/manrope_latin_wght_normal-s.p.3mbsihvb8fg7z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"changeshield","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
+0:{"b":"ljQ2AQ7WCXYH53bTp-XhE","t":{"t":{"s":"","h":84,"c":"$Q1"}}}

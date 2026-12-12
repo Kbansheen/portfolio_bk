@@ -5,7 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Check, Copy, Menu, Moon, Sun, X } from "lucide-react";
 import { animate, inView } from "motion";
-import { metrics, profile } from "@/content/portfolio";
+import { basePath, metrics, profile } from "@/content/portfolio";
 
 const sections = [
   "Home",
@@ -172,7 +172,7 @@ export function Network() {
       }}
     >
       <Image
-        src="/network.webp"
+        src={basePath + "/network.webp"}
         alt=""
         width={1280}
         height={1230}

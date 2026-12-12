@@ -1,0 +1,52 @@
+1:"/portfolio_bk/_next/static/chunks/12zzghlqdi8c5.js"
+2:"/portfolio_bk/_next/static/chunks/18uy891ygn3ja.js"
+3:"/portfolio_bk/_next/static/chunks/0vxhxaamlmvsw.js"
+4:"LoadingBoundaryProvider"
+5:I[39756,["$1","$2","$3"],"$4"]
+6:"$Sreact.fragment"
+7:I[61044,["$1","$2","$3"],"Header"]
+8:I[39756,["$1","$2","$3"],"default"]
+9:"/portfolio_bk/_next/static/chunks/3eqr-bdj8b_e-.js"
+a:I[8821,["$1","$2","$3","$9"],"default"]
+b:I[37457,["$1","$2","$3"],"default"]
+c:"/portfolio_bk/_next/static/chunks/2-5locckso1t2.js"
+d:"/portfolio_bk/_next/static/chunks/05v7zj7bffnso.js"
+e:I[22016,["$1","$2","$3","$c","$d"],""]
+f:I[5014,["$1","$2","$3","$c","$d"],"default"]
+25:"ViewportBoundary"
+26:I[97367,["$1","$2","$3"],"$25"]
+27:"MetadataBoundary"
+28:I[97367,["$1","$2","$3"],"$27"]
+29:"$Sreact.suspense"
+2a:I[27201,["$1","$2","$3"],"IconMark"]
+:HL["/portfolio_bk/_next/static/chunks/1qbkn-nj7f3nm.css","style"]
+11:X
+14:X
+14:C
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$6","c",{"children":[["$","article",null,{"className":"study","children":[["$","$Le",null,{"href":"/#projects","className":"textLink","children":[["$","$Lf",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]}}]," Selected work"]}],["$","div",null,{"className":"eyebrow","children":"Applied AI · Document retrieval"}],["$","h1",null,{"children":"RAG-powered PDF analyser"}],["$","p",null,{"className":"lead","children":"A conversational search tool that retrieves passages by meaning and streams an answer beside the source document."}],["$","small",null,{"children":"Python · LangChain · TypeScript · SvelteKit · Semantic search"}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"textLink","href":"https://github.com/Kbansheen/rag-semantic-search-document-retrieval","children":["GitHub ",["$","$Lf",null,{"icon":{"name":"arrow-up-right","size":24,"node":[["path",{"d":"M7 7h10v10","key":"1tivn9"}],["path",{"d":"M7 17 17 7","key":"1vkiza"}]]}}]]}],["$","a",null,{"href":"https://doi.org/10.1063/5.0327593","className":"textLink","children":["Related ","AIP Publishing"," paper ",["$","$Lf",null,{"icon":"$17:0:1:d:r:props:children:0:props:children:5:props:children:0:props:children:1:props:icon"}]]}],false]}],["$","h2",null,{"children":"The problem"}],["$","p",null,{"children":"A reader may know what they want to ask without knowing which words the document uses. Keyword matching can miss the relevant passage."}],["$","h2",null,{"children":"What I built"}],["$","p",null,{"children":"I built a web application that divides a PDF into semantic chunks, retrieves the most relevant text and passes it to a language model through LangChain. The interface places the conversation next to the document."}],["$","ol",null,{"className":"flow","aria-label":"System flow","children":[["$","li","PDF upload",{"children":[false,"PDF upload"]}],["$","li","Semantic chunks",{"children":[["$","$Lf",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"aria-hidden":true}],"Semantic chunks"]}],"$L18","$L19","$L1a"]}],"$L1b","$L1c","$L1d","$L1e","$L1f",false,"$L20"]}],["$L21","$L22"],"$L23"]}],"p":"$@24","v":null,"s":"$11"}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"pdf-analyser","s":[]},"h":96,"d":{"r":["$","$6","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$14","s":"$11"},"c":"$Q17"}]]
+12:[["children",{"s":"work","h":96,"d":{"r":["$","$6","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@13","v":"$14","s":"$11"},"c":"$Q15"}]]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L5",null,{"loading":[["$","div","l",{"className":"blockPage","role":"status","children":"Loading portfolio…"}],[],null],"children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/portfolio_bk/_next/static/chunks/1qbkn-nj7f3nm.css","precedence":"next"}],["$","script","script-0",{"src":"/portfolio_bk/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/portfolio_bk/_next/static/chunks/18uy891ygn3ja.js","async":true}],["$","script","script-2",{"src":"/portfolio_bk/_next/static/chunks/0vxhxaamlmvsw.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"_7dKmMq_className","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch{}"}}]}],["$","body",null,{"id":"top","children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L7",null,{}],["$","main",null,{"id":"main","className":"wrap","children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/portfolio_bk/_next/static/chunks/3eqr-bdj8b_e-.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"blockPage","children":[["$","div",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Page not found"}],["$","$Le",null,{"href":"/","className":"primary","children":"Return home"}]]}],[]]}]}],["$","footer",null,{"className":"wrap flex flex-wrap items-center justify-between gap-5","children":[["$","span",null,{"children":["© ",2026," Bansheen Kaur"]}],["$","div",null,{"className":"flex gap-6","children":[["$","a",null,{"href":"https://github.com/Kbansheen","children":"GitHub"}],["$","a",null,{"href":"https://www.linkedin.com/in/bansheen-kaur-a8120b227/","children":"LinkedIn"}]]}],["$","$Le",null,{"className":"textLink","href":"#top","children":["Back to top ",["$","$Lf",null,{"icon":{"name":"arrow-up","size":24,"node":[["path",{"d":"m5 12 7-7 7 7","key":"hav0vg"}],["path",{"d":"M12 19V5","key":"x0mq9r"}]]}}]]}]]}]]}]]}]]}]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":["$","$6","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"RAG-powered PDF analyser | Bansheen Kaur"}],["$","meta","1",{"name":"description","content":"A conversational search tool that retrieves passages by meaning and streams an answer beside the source document."}],["$","link","2",{"rel":"canonical","href":"https://kbansheen.github.io/portfolio_bk/work/pdf-analyser/"}],["$","meta","3",{"property":"og:title","content":"RAG-powered PDF analyser"}],["$","meta","4",{"property":"og:description","content":"A conversational search tool that retrieves passages by meaning and streams an answer beside the source document."}],["$","meta","5",{"property":"og:image","content":"https://kbansheen.github.io/portfolio_bk/social.png"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"RAG-powered PDF analyser"}],["$","meta","8",{"name":"twitter:description","content":"A conversational search tool that retrieves passages by meaning and streams an answer beside the source document."}],["$","meta","9",{"name":"twitter:image","content":"https://kbansheen.github.io/portfolio_bk/social.png"}],["$","link","10",{"rel":"icon","href":"/portfolio_bk/icon.svg?icon.3ifn_4j9a91b1.svg","sizes":"any","type":"image/svg+xml"}],["$","$L2a","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2b","v":null,"s":"$11"}},"u":"$@2c","b":"ljQ2AQ7WCXYH53bTp-XhE"}
+2d:I[5500,["$1","$2","$3","$c","$d"],"Image"]
+2e:I[97367,["$1","$2","$3"],"OutletBoundary"]
+18:["$","li","Vector search",{"children":[["$","$Lf",null,{"icon":"$17:0:1:d:r:props:children:0:props:children:10:props:children:1:props:children:0:props:icon","aria-hidden":true}],"Vector search"]}]
+19:["$","li","Grounded prompt",{"children":[["$","$Lf",null,{"icon":"$17:0:1:d:r:props:children:0:props:children:10:props:children:1:props:children:0:props:icon","aria-hidden":true}],"Grounded prompt"]}]
+1a:["$","li","Streamed answer",{"children":[["$","$Lf",null,{"icon":"$17:0:1:d:r:props:children:0:props:children:10:props:children:1:props:children:0:props:icon","aria-hidden":true}],"Streamed answer"]}]
+1b:["$","h2",null,{"children":"Engineering challenge"}]
+1c:["$","p",null,{"children":"Waiting for a full response interrupted the reading experience. I streamed the answer from the server as it was generated and used reader feedback to refine retrieval."}]
+1d:["$","h2",null,{"children":"Results"}]
+1e:["$","p",null,{"children":"Readers can upload a document, ask follow-up questions and compare the response with the original PDF in one view. The associated paper describes the retrieval system."}]
+1f:["$","figure",null,{"children":[["$","a",null,{"href":"/portfolio_bk/chat-interface.png","children":["$","$L2d",null,{"alt":"PDF analyser showing an answer in the chat pane beside the original document.","width":1306,"height":586,"src":"/portfolio_bk/chat-interface.png","unoptimized":true}]}],["$","figcaption",null,{"children":["PDF analyser showing an answer in the chat pane beside the original document."," Open image for full detail."]}]]}]
+20:["$","$Le",null,{"className":"nextProject","href":"/work/knowledge","children":[["$","span",null,{"className":"eyebrow","children":"Next case study"}],"AI knowledge management and automation"," ",["$","$Lf",null,{"icon":"$17:0:1:d:r:props:children:0:props:children:10:props:children:1:props:children:0:props:icon"}]]}]
+21:["$","script","script-0",{"src":"/portfolio_bk/_next/static/chunks/2-5locckso1t2.js","async":true}]
+22:["$","script","script-1",{"src":"/portfolio_bk/_next/static/chunks/05v7zj7bffnso.js","async":true}]
+23:["$","$L2e",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+11:300
+2f:null
+2c:true
+11:C
+16:"$undefined"
+13:"$undefined"
+10:"$undefined"
+2b:"$undefined"
+24:"$undefined"

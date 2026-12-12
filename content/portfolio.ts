@@ -1,3 +1,4 @@
+export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export const profile = {
   name: "Bansheen Kaur",
   location: "Gurugram, India",
@@ -7,7 +8,7 @@ export const profile = {
     "I build AI systems that help support teams find reliable answers. My research explores how cloud access should change as user behaviour evolves.",
   github: "https://github.com/Kbansheen",
   linkedin: "https://www.linkedin.com/in/bansheen-kaur-a8120b227/",
-  resume: "/Bansheen-Kaur.pdf",
+  resume: basePath + "/Bansheen-Kaur.pdf",
   about: [
     "At Amazon, I worked on how Alexa services handle configuration changes. At MyOperator, I work on a different kind of reliability. When a support agent asks a question, the answer depends on which documents are current and what happens when a chatbot gets something wrong.",
     "My M.Tech research starts with a related question. When new evidence arrives, should a system change an earlier decision? I study how cloud services can reassess trust after sign-in. I want to build systems that respond to new information and make their decisions easier to understand.",
@@ -138,7 +139,7 @@ export const projects: Project[] = [
     stack: ["Python", "AWS CloudTrail", "Isolation Forest", "MITRE ATT&CK"],
     repo: "AI-Cloud-Forensics-Zero-Trust",
     paper: 1,
-    image: "/fig_mttd.png",
+    image: basePath + "/fig_mttd.png",
     alt: "Simulation results comparing detection times by scenario for static and continuous trust evaluation.",
   },
   {
@@ -171,7 +172,7 @@ export const projects: Project[] = [
     ],
     repo: "rag-semantic-search-document-retrieval",
     paper: 0,
-    image: "/chat-interface.png",
+    image: basePath + "/chat-interface.png",
     alt: "PDF analyser showing an answer in the chat pane beside the original document.",
   },
   {
