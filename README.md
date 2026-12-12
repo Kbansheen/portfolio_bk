@@ -36,9 +36,9 @@ Open [the production preview](http://127.0.0.1:4317). Only one preview can occup
 
 ## Deployment preparation
 
-The local source is on the redesign branch. The original site is preserved locally on backup/pre-redesign at 31617c6. The working repository has no configured publishing remote. The ZIP contains only the new source snapshot.
+The Next.js source lives on main. The original site is preserved locally on backup/pre-redesign at 31617c6. The root index.html, favicon.svg, css/, js/ and images/ keep the original GitHub Pages site available until the new design is deployed. Its résumé link uses the phone-free PDF in public/. Next.js uses app/page.tsx.
 
-1. After explicit publishing approval, connect the intended GitHub repository and review the redesign branch diff. Keep the backup available. A push to an integrated repository may trigger hosting automatically.
+1. Review the main branch before connecting a deployment service. A push to an integrated repository may trigger hosting automatically.
 2. Import the project root into Vercel using its Next.js preset, Node 24, npm ci and npm run build. Keep the default Next.js output setting. The application configuration is in next.config.ts. No static export or custom routing rules are needed.
 3. Set SITE_URL to the final HTTPS origin with no path before the production build. This configures canonical links, Open Graph images, robots and the sitemap. The fallback is VERCEL_PROJECT_PRODUCTION_URL, then the local preview origin. Check the resulting host before public release.
 4. Verify the hosted preview on mobile and desktop, including the PDF, email, social links, citations, static case-study routes, 404, sitemap and robots. Recheck Lighthouse over the deployed network. Promote only after approval.
